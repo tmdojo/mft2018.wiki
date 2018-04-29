@@ -10,4 +10,7 @@ This is the companion page for Ferrite-kun Maker Dojo at Maker Faire Tokyo 2018.
 
 https://github.com/shunyas/piezo_flasher
 
+![layout](img/piezo_flasher_layout.png)
+
+![schematics](img/piezo_flasher_schematics.png)
 

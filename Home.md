@@ -14,3 +14,10 @@ https://github.com/shunyas/piezo_flasher
 
 ![schematics](img/piezo_flasher_schematics.png)
 
+## FeatherWing-for-MESH
+
+This is a GPIO accessory for Sony MESH GPIO tag, featuring three buttons for Digital In, three LED's for Digital Out, a potentiometer for Analog In and another LED for PWM Out.
+
+It also acts as a wing for Adafruit Feather line of microcontroller boards connecting to Sony MESH GPIO tag.
+
+See [Wiki](https://github.com/aerialist/FeatherWing-for-MESH/wiki) for documentation.

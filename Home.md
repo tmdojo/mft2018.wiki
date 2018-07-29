@@ -10,10 +10,6 @@ This is the companion page for Ferrite-kun Maker Dojo at Maker Faire Tokyo 2018.
 
 https://github.com/shunyas/piezo_flasher
 
-![layout](img/piezo_flasher_layout.png)
-
-![schematics](img/piezo_flasher_schematics.png)
-
 ## FeatherWing-for-MESH
 
 This is a GPIO accessory for Sony MESH GPIO tag, featuring three buttons for Digital In, three LED's for Digital Out, a potentiometer for Analog In and another LED for PWM Out.
@@ -21,3 +17,5 @@ This is a GPIO accessory for Sony MESH GPIO tag, featuring three buttons for Dig
 It also acts as a wing for Adafruit Feather line of microcontroller boards connecting to Sony MESH GPIO tag.
 
 See [Wiki](https://github.com/aerialist/FeatherWing-for-MESH/wiki) for documentation.
+
+![mesh_wing](img/withMESHGPIOTAG_top.JPG)
